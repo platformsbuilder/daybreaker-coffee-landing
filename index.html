@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daybreaker Coffee Subscription — Your Morning Deserves Better</title>
+  <meta name="description" content="Single-origin beans roasted within 48 hours of shipping. Sourced from small farms. Delivered to your door.">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <style>
+    :root {
+      --color-primary: #C8553D;
+      --color-secondary: #F2E8D5;
+      --color-accent: #D4A24E;
+      --color-background: #1A1209;
+      --color-text: #FAF6EF;
+      --color-border: #3B2F20;
+
+      --font-display: 'DM Serif Display', serif;
+      --font-body: 'Inter', sans-serif;
+
+      --space-1: 8px;
+      --space-2: 16px;
+      --space-3: 24px;
+      --space-4: 32px;
+      --space-5: 48px;
+      --space-6: 64px;
+      --space-7: 80px;
+      --space-8: 120px;
+    }
+    body {
+      font-family: var(--font-body);
+      margin: 0;
+      overflow-x: hidden;
+    }
+    h1, h2 { font-family: var(--font-display); }
+    details summary { cursor: pointer; list-style: none; }
+    details summary::-webkit-details-marker { display: none; }
+    details[open] summary .faq-chevron { transform: rotate(180deg); }
+    .faq-chevron { transition: transform 0.3s ease; }
+  </style>
+</head>
+<body class="bg-[#1A1209] text-[#FAF6EF]">
+
+  <!-- ===== NAV ===== -->
+  <nav class="sticky top-0 z-50 bg-[#1A1209]/95 backdrop-blur-md border-b border-[#3B2F20]">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="#hero" class="font-[var(--font-display)] text-xl md:text-2xl font-bold text-[#FAF6EF] tracking-wide" style="font-family: 'DM Serif Display', serif;">Daybreaker</a>
+
+      <!-- Desktop nav -->
+      <div class="hidden md:flex items-center gap-8">
+        <a href="#how-it-works" class="text-sm font-medium text-[#FAF6EF]/80 hover:text-[#D4A24E] transition-colors">How It Works</a>
+        <a href="#pricing" class="text-sm font-medium text-[#FAF6EF]/80 hover:text-[#D4A24E] transition-colors">Pricing</a>
+        <a href="#features" class="text-sm font-medium text-[#FAF6EF]/80 hover:text-[#D4A24E] transition-colors">Our Story</a>
+        <a href="#faq" class="text-sm font-medium text-[#FAF6EF]/80 hover:text-[#D4A24E] transition-colors">FAQ</a>
+        <a href="#pricing" class="rounded-full px-6 py-2.5 text-sm font-semibold bg-[#C8553D] text-[#FAF6EF] hover:scale-105 hover:shadow-xl transition-all duration-300">Start Your First Bag</a>
+      </div>
+
+      <!-- Mobile hamburger -->
+      <button id="mobile-menu-btn" class="md:hidden text-[#FAF6EF] p-2" aria-label="Open navigation menu">
+        <span class="material-symbols-outlined text-3xl">menu</span>
+      </button>
+    </div>
+
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-[#1A1209] border-t border-[#3B2F20] px-6 pb-6">
+      <a href="#how-it-works" class="block py-3 text-[#FAF6EF]/80 hover:text-[#D4A24E] transition-colors font-medium mobile-nav-link">How It Works</a>
+      <a href="#pricing" class="block py-3 text-[#FAF6EF]/80 hover:text-[#D4A24E] transition-colors font-medium mobile-nav-link">Pricing</a>
+      <a href="#features" class="block py-3 text-[#FAF6EF]/80 hover:text-[#D4A24E] transition-colors font-medium mobile-nav-link">Our Story</a>
+      <a href="#faq" class="block py-3 text-[#FAF6EF]/80 hover:text-[#D4A24E] transition-colors font-medium mobile-nav-link">FAQ</a>
+      <a href="#pricing" class="mt-3 block text-center rounded-full px-6 py-3 text-sm font-semibold bg-[#C8553D] text-[#FAF6EF] hover:scale-105 transition-all duration-300 mobile-nav-link">Start Your First Bag</a>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <header id="hero" class="relative min-h-[90vh] flex items-center" data-aos="fade-in">
+    <div class="absolute inset-0">
+      <img src="https://images.pexels.com/photos/34768070/pexels-photo-34768070.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Warm morning light as coffee is poured into a cup at an outdoor cafe table in Baghdad." class="w-full h-full object-cover" loading="eager">
+      <div class="absolute inset-0 bg-gradient-to-r from-[#1A1209] via-[#1A1209]/90 to-[#1A1209]/60"></div>
+    </div>
+    <div class="relative z-10 max-w-7xl mx-auto px-6 py-20 md:py-32">
+      <div class="max-w-2xl">
+        <h1 class="text-5xl md:text-7xl font-bold text-[#FAF6EF] leading-tight mb-6" style="font-family: 'DM Serif Display', serif;" data-aos="fade-up" data-aos-delay="100">Your Morning Deserves Better Than Ordinary</h1>
+        <p class="text-lg md:text-xl leading-relaxed text-[#FAF6EF]/90 mb-8 max-w-lg" data-aos="fade-up" data-aos-delay="200">Single-origin beans roasted within 48 hours of shipping. Sourced from small farms. Delivered to your door.</p>
+        <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4" data-aos="fade-up" data-aos-delay="300">
+          <a href="#pricing" class="rounded-full px-8 py-4 text-lg font-semibold bg-[#C8553D] text-[#FAF6EF] hover:scale-105 hover:shadow-xl transition-all duration-300 inline-block">Start Your First Bag — $14</a>
+          <a href="#how-it-works" class="text-[#D4A24E] font-medium text-lg underline underline-offset-4 hover:text-[#FAF6EF] transition-colors">See How It Works</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== PROBLEM ===== -->
+  <section id="problem" class="bg-[#1A1209] py-20 md:py-32">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-3xl md:text-4xl font-bold text-[#FAF6EF] mb-10 text-center" style="font-family: 'DM Serif Display', serif;" data-aos="fade-up">Grocery Shelf Coffee Has a Dirty Secret</h2>
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div class="flex gap-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="flex-1 rounded-xl overflow-hidden opacity-60">
+            <img src="https://images.pexels.com/photos/37306877/pexels-photo-37306877.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Colorful coffee cherries drying on wooden racks under sunlight, illustrating natural coffee processing." class="w-full h-48 md:h-64 object-cover grayscale" loading="lazy">
+            <p class="text-center text-sm text-[#FAF6EF]/50 mt-2 font-medium">Stale. Months old.</p>
+          </div>
+          <div class="flex-1 rounded-xl overflow-hidden">
+            <img src="https://images.pexels.com/photos/12165306/pexels-photo-12165306.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Top view of fresh roasted coffee beans spilling from a burlap sack on a black surface." class="w-full h-48 md:h-64 object-cover" loading="lazy">
+            <p class="text-center text-sm text-[#D4A24E] mt-2 font-medium">Fresh. Days old.</p>
+          </div>
+        </div>
+        <div data-aos="fade-up" data-aos-delay="200">
+          <p class="text-lg leading-relaxed text-[#FAF6EF]/85">That bag sitting on the shelf? It was roasted 3–6 months ago. Ground beans lose 60% of their aroma within 15 minutes of grinding. Pre-ground supermarket coffee has been going stale since before it reached the store. You're brewing yesterday's coffee — literally. The result: flat, bitter, forgettable cups that need cream and sugar to mask what's missing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SOLUTION ===== -->
+  <section id="solution" class="bg-[#F2E8D5] py-20 md:py-32">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-3xl md:text-4xl font-bold text-[#1A1209] mb-4 text-center" style="font-family: 'DM Serif Display', serif;" data-aos="fade-up">Roasted This Week. At Your Door Next.</h2>
+      <p class="text-center text-[#1A1209]/70 text-lg mb-16 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="100">Daybreaker started at a kitchen table in Portland — two friends tired of stale supermarket bags and bland drip. We partnered directly with smallholder farmers in Colombia, Ethiopia, and Guatemala to bring you beans picked at peak ripeness and roasted in small batches the week they ship. No warehouses. No shelf life. Just coffee the way the roaster intended you to taste it.</p>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Pillar 1 -->
+        <div class="backdrop-blur-md bg-white/10 border border-white/20 rounded-2xl p-6 overflow-hidden" data-aos="fade-up" data-aos-delay="100">
+          <img src="https://images.pexels.com/photos/12165306/pexels-photo-12165306.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Top view of fresh roasted coffee beans spilling from a burlap sack on a black surface." class="w-full h-48 object-cover rounded-xl mb-6" loading="lazy">
+          <div class="flex items-center gap-3 mb-3">
+            <span class="material-symbols-outlined text-[#C8553D] text-3xl">globe_asia</span>
+            <h3 class="text-xl font-bold text-[#1A1209]">Direct Farm Sourcing</h3>
+          </div>
+          <p class="text-[#1A1209]/80 leading-relaxed">We work with 23 smallholder farms across 6 countries. No middlemen. Fair prices for farmers, traceable beans for you.</p>
+        </div>
+
+        <!-- Pillar 2 -->
+        <div class="backdrop-blur-md bg-white/10 border border-white/20 rounded-2xl p-6 overflow-hidden" data-aos="fade-up" data-aos-delay="200">
+          <img src="https://images.pexels.com/photos/10568471/pexels-photo-10568471.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="A man holds a metal container filled with fresh coffee beans on a kitchen counter." class="w-full h-48 object-cover rounded-xl mb-6" loading="lazy">
+          <div class="flex items-center gap-3 mb-3">
+            <span class="material-symbols-outlined text-[#C8553D] text-3xl">local_fire_department</span>
+            <h3 class="text-xl font-bold text-[#1A1209]">Small-Batch Roasting</h3>
+          </div>
+          <p class="text-[#1A1209]/80 leading-relaxed">Every batch is 50 lbs or less, roasted by hand in Portland. Your roast date is printed on every bag — never older than 5 days when it ships.</p>
+        </div>
+
+        <!-- Pillar 3 -->
+        <div class="backdrop-blur-md bg-white/10 border border-white/20 rounded-2xl p-6 overflow-hidden" data-aos="fade-up" data-aos-delay="300">
+          <img src="https://images.pexels.com/photos/6166820/pexels-photo-6166820.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Elegant pour over coffee being made with a dripper on a sophisticated wooden chair." class="w-full h-48 object-cover rounded-xl mb-6" loading="lazy">
+          <div class="flex items-center gap-3 mb-3">
+            <span class="material-symbols-outlined text-[#C8553D] text-3xl">lock</span>
+            <h3 class="text-xl font-bold text-[#1A1209]">Freshness Locked</h3>
+          </div>
+          <p class="text-[#1A1209]/80 leading-relaxed">Nitrogen-flushed, compostable packaging seals in flavor from roaster to your kitchen. No warehouse stops. No shelf decay.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SOCIAL PROOF ===== -->
+  <section id="social-proof" class="bg-[#1A1209] py-20 md:py-32">
+    <div class="max-w-7xl mx-auto px-6">
+      <p class="text-center text-[#D4A24E] font-semibold text-lg mb-4" data-aos="fade-up">
+        <span class="material-symbols-outlined align-middle mr-1">groups</span>
+        Join 12,400+ subscribers who wake up better.
+      </p>
+      <h2 class="text-3xl md:text-4xl font-bold text-[#FAF6EF] mb-16 text-center" style="font-family: 'DM Serif Display', serif;" data-aos="fade-up" data-aos-delay="100">What Our Subscribers Say</h2>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Testimonial 1 -->
+        <div class="relative bg-[#3B2F20] rounded-2xl p-8 border border-[#D4A24E]/20" data-aos="fade-up" data-aos-delay="100">
+          <span class="text-6xl opacity-20 absolute top-2 left-4 text-[#D4A24E]" style="font-family: 'DM Serif Display', serif;">"</span>
+          <p class="text-[#FAF6EF]/90 leading-relaxed mb-6 relative z-10">I cancelled my local roaster subscription after the first Daybreaker bag. The Ethiopian Yirgacheffe had this jasmine-and-citrus thing that I'd never tasted in a home brew before.</p>
+          <div class="flex items-center gap-4">
+            <img src="https://images.pexels.com/photos/8102049/pexels-photo-8102049.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Asian woman in a blazer holding a mug, with colleagues in an office kitchen setting." class="w-12 h-12 rounded-full object-cover" loading="lazy">
+            <div>
+              <p class="font-semibold text-[#FAF6EF]">Elena Marchetti</p>
+              <p class="text-sm text-[#FAF6EF]/60">Chicago, IL · subscriber since 2025</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="relative bg-[#3B2F20] rounded-2xl p-8 border border-[#D4A24E]/20" data-aos="fade-up" data-aos-delay="200">
+          <span class="text-6xl opacity-20 absolute top-2 left-4 text-[#D4A24E]" style="font-family: 'DM Serif Display', serif;">"</span>
+          <p class="text-[#FAF6EF]/90 leading-relaxed mb-6 relative z-10">I'm particular about roast dates. Daybreaker prints it right on the bag, and mine always arrives within 6 days of roasting. That's unheard of at this price.</p>
+          <div class="flex items-center gap-4">
+            <img src="https://images.pexels.com/photos/5256120/pexels-photo-5256120.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Young barefoot African American female with cup of hot drink standing on floor with dog at home" class="w-12 h-12 rounded-full object-cover" loading="lazy">
+            <div>
+              <p class="font-semibold text-[#FAF6EF]">David Okonkwo</p>
+              <p class="text-sm text-[#FAF6EF]/60">Seattle, WA · subscriber since 2024</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="relative bg-[#3B2F20] rounded-2xl p-8 border border-[#D4A24E]/20" data-aos="fade-up" data-aos-delay="300">
+          <span class="text-6xl opacity-20 absolute top-2 left-4 text-[#D4A24E]" style="font-family: 'DM Serif Display', serif;">"</span>
+          <p class="text-[#FAF6EF]/90 leading-relaxed mb-6 relative z-10">I gifted a 3-month subscription to my sister. She texted me photos of every single bag. Now she buys her own.</p>
+          <div class="flex items-center gap-4">
+            <img src="https://images.pexels.com/photos/4820732/pexels-photo-4820732.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Man working with coffee roaster machinery in an industrial workshop setting." class="w-12 h-12 rounded-full object-cover" loading="lazy">
+            <div>
+              <p class="font-semibold text-[#FAF6EF]">Anika Patel</p>
+              <p class="text-sm text-[#FAF6EF]/60">Denver, CO · subscriber since 2025</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURES ===== -->
+  <section id="features" class="bg-[#F2E8D5] py-20 md:py-32">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-3xl md:text-4xl font-bold text-[#1A1209] mb-16 text-center" style="font-family: 'DM Serif Display', serif;" data-aos="fade-up">What Makes Daybreaker Different</h2>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Feature 1 -->
+        <div class="bg-[#F2E8D5] border border-[#3B2F20] rounded-2xl p-8" data-aos="fade-up" data-aos-delay="100">
+          <span class="material-symbols-outlined text-[#C8553D] text-4xl mb-4 block">travel_explore</span>
+          <h3 class="text-xl font-bold text-[#1A1209] mb-3">Single-Origin, Always</h3>
+          <p class="text-[#1A1209]/80 leading-relaxed">Every bag comes from one farm, one harvest, one story. We rotate origins monthly so your palate never gets bored — Colombia this month, Rwanda the next. Tasting notes and brew guides included with every shipment.</p>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="bg-[#F2E8D5] border border-[#3B2F20] rounded-2xl p-8" data-aos="fade-up" data-aos-delay="200">
+          <span class="material-symbols-outlined text-[#C8553D] text-4xl mb-4 block">rocket_launch</span>
+          <h3 class="text-xl font-bold text-[#1A1209] mb-3">Roasted Fresh, Shipped Fast</h3>
+          <p class="text-[#1A1209]/80 leading-relaxed">We roast on Tuesdays and Thursdays, ship on Wednesdays and Fridays. Your beans spend more time in transit than on a shelf — because our shelf doesn't exist. Average from roast to doorstep: 4 days.</p>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="bg-[#F2E8D5] border border-[#3B2F20] rounded-2xl p-8" data-aos="fade-up" data-aos-delay="300">
+          <span class="material-symbols-outlined text-[#C8553D] text-4xl mb-4 block">pause_circle</span>
+          <h3 class="text-xl font-bold text-[#1A1209] mb-3">Skip, Pause, Cancel Anytime</h3>
+          <p class="text-[#1A1209]/80 leading-relaxed">Going on vacation? Pause in two taps. Stocked up? Skip a shipment. Done? Cancel with no fees, no phone calls, no guilt. Your subscription works for you, not the other way around.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRICING ===== -->
+  <section id="pricing" class="bg-[#1A1209] py-20 md:py-32">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-3xl md:text-4xl font-bold text-[#FAF6EF] mb-16 text-center" style="font-family: 'DM Serif Display', serif;" data-aos="fade-up">Pick Your Ritual</h2>
+
+      <div class="grid md:grid-cols-3 gap-8 max-w-4xl mx-auto">
+        <!-- Tier 1: The Starter -->
+        <div class="bg-[#3B2F20] rounded-2xl p-8 text-center flex flex-col" data-aos="fade-up" data-aos-delay="100">
+          <h3 class="text-xl font-bold text-[#FAF6EF] mb-2">The Starter</h3>
+          <div class="mb-6">
+            <span class="text-4xl font-bold text-[#FAF6EF]" style="font-family: 'DM Serif Display', serif;">$14</span>
+            <span class="text-[#FAF6EF]/60 text-sm">/bag · every 2 weeks</span>
+          </div>
+          <ul class="text-left text-[#FAF6EF]/80 space-y-3 mb-8 flex-1">
+            <li class="flex items-start gap-2"><span class="material-symbols-outlined text-[#D4A24E] text-lg mt-0.5">check_circle</span> 1 × 12oz bag, single-origin whole bean</li>
+            <li class="flex items-start gap-2"><span class="material-symbols-outlined text-[#D4A24E] text-lg mt-0.5">check_circle</span> Tasting card</li>
+            <li class="flex items-start gap-2"><span class="material-symbols-outlined text-[#D4A24E] text-lg mt-0.5">check_circle</span> Brew guide</li>
+            <li class="flex items-start gap-2"><span class="material-symbols-outlined text-[#D4A24E] text-lg mt-0.5">check_circle</span> Free shipping</li>
+          </ul>
+          <a href="#" class="rounded-full px-8 py-4 text-lg font-semibold border-2 border-[#C8553D] text-[#FAF6EF] hover:bg-[#C8553D] hover:scale-105 hover:shadow-xl transition-all duration-300 block">Start with The Starter</a>
+        </div>
+
+        <!-- Tier 2: The Daily (Most Popular) -->
+        <div class="bg-[#3B2F20] rounded-2xl p-8 text-center flex flex-col border-t-4 border-[#D4A24E] relative" data-aos="fade-up" data-aos-delay="200">
+          <span class="absolute -top-4 left-1/2 -translate-x-1/2 bg-[#D4A24E] text-[#1A1209] text-xs font-bold px-4 py-1 rounded-full uppercase tracking-wider">Most Popular</span>
+          <h3 class="text-xl font-bold text-[#FAF6EF] mb-2 mt-2">The Daily</h3>
+          <div class="mb-6">
+            <span class="text-4xl font-bold text-[#FAF6EF]" style="font-family: 'DM Serif Display', serif;">$24</span>
+            <span class="text-[#FAF6EF]/60 text-sm">/bag · every 2 weeks</span>
+          </div>
+          <ul class="text-left text-[#FAF6EF]/80 space-y-3 mb-8 flex-1">
+            <li class="flex items-start gap-2"><span class="material-symbols-outlined text-[#D4A24E] text-lg mt-0.5">check_circle</span> 2 × 12oz bags, single-origin whole bean</li>
+            <li class="flex items-start gap-2"><span class="material-symbols-outlined text-[#D4A24E] text-lg mt-0.5">check_circle</span> Tasting cards</li>
+            <li class="flex items-start gap-2"><span class="material-symbols-outlined text-[#D4A24E] text-lg mt-0.5">check_circle</span> Brew guide</li>
+            <li class="flex items-start gap-2"><span class="material-symbols-outlined text-[#D4A24E] text-lg mt-0.5">check_circle</span> Priority origin picks</li>
+            <li class="flex items-start gap-2"><span class="material-symbols-outlined text-[#D4A24E] text-lg mt-0.5">check_circle</span> Free shipping</li>
+          </ul>
+          <a href="#" class="rounded-full px-8 py-4 text-lg font-semibold bg-[#C8553D] text-[#FAF6EF] hover:scale-105 hover:shadow-xl transition-all duration-300 block">Go Daily</a>
+        </div>
+
+        <!-- Tier 3: The Gift -->
+        <div class="bg-[#3B2F20] rounded-2xl p-8 text-center flex flex-col" data-aos="fade-up" data-aos-delay="300">
+          <h3 class="text-xl font-bold text-[#FAF6EF] mb-2">The Gift</h3>
+          <div class="mb-6">
+            <span class="text-4xl font-bold text-[#FAF6EF]" style="font-family: 'DM Serif Display', serif;">$42</span>
+            <span class="text-[#FAF6EF]/60 text-sm">/ 3 months prepaid</span>
+          </div>
+          <ul class="text-left text-[#FAF6EF]/80 space-y-3 mb-8 flex-1">
+            <li class="flex items-start gap-2"><span class="material-symbols-outlined text-[#D4A24E] text-lg mt-0.5">check_circle</span> 3 × 12oz bags (one per month)</li>
+            <li class="flex items-start gap-2"><span class="material-symbols-outlined text-[#D4A24E] text-lg mt-0.5">check_circle</span> Gift card insert</li>
+            <li class="flex items-start gap-2"><span class="material-symbols-outlined text-[#D4A24E] text-lg mt-0.5">check_circle</span> Handwritten note option</li>
+            <li class="flex items-start gap-2"><span class="material-symbols-outlined text-[#D4A24E] text-lg mt-0.5">check_circle</span> Free shipping</li>
+          </ul>
+          <a href="#" class="rounded-full px-8 py-4 text-lg font-semibold border-2 border-[#C8553D] text-[#FAF6EF] hover:bg-[#C8553D] hover:scale-105 hover:shadow-xl transition-all duration-300 block">Send a Gift</a>
+        </div>
+      </div>
+
+      <!-- Secondary CTA after pricing -->
+      <div class="text-center mt-16" data-aos="fade-up">
+        <p class="text-[#FAF6EF]/70 text-lg mb-6">Every plan includes free shipping, a freshness guarantee, and the freedom to skip, pause, or cancel anytime.</p>
+        <a href="#pricing" class="rounded-full px-8 py-4 text-lg font-semibold bg-[#C8553D] text-[#FAF6EF] hover:scale-105 hover:shadow-xl transition-all duration-300 inline-block">Start Your First Bag — $14</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOW IT WORKS ===== -->
+  <section id="how-it-works" class="bg-[#F2E8D5] py-20 md:py-32">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-3xl md:text-4xl font-bold text-[#1A1209] mb-16 text-center" style="font-family: 'DM Serif Display', serif;" data-aos="fade-up">How It Works</h2>
+
+      <div class="grid md:grid-cols-3 gap-12 max-w-4xl mx-auto mb-20">
+        <div class="text-center" data-aos="fade-up" data-aos-delay="100">
+          <div class="w-16 h-16 rounded-full bg-[#C8553D] text-[#FAF6EF] flex items-center justify-center mx-auto mb-4 text-2xl font-bold" style="font-family: 'DM Serif Display', serif;">1</div>
+          <h3 class="text-lg font-bold text-[#1A1209] mb-2">Pick your plan</h3>
+          <p class="text-[#1A1209]/70 leading-relaxed">Choose your bag size, frequency, and roast preference.</p>
+        </div>
+        <div class="text-center" data-aos="fade-up" data-aos-delay="200">
+          <div class="w-16 h-16 rounded-full bg-[#C8553D] text-[#FAF6EF] flex items-center justify-center mx-auto mb-4 text-2xl font-bold" style="font-family: 'DM Serif Display', serif;">2</div>
+          <h3 class="text-lg font-bold text-[#1A1209] mb-2">We roast and ship</h3>
+          <p class="text-[#1A1209]/70 leading-relaxed">Your beans are roasted within 48 hours of your shipment date and mailed the next day.</p>
+        </div>
+        <div class="text-center" data-aos="fade-up" data-aos-delay="300">
+          <div class="w-16 h-16 rounded-full bg-[#C8553D] text-[#FAF6EF] flex items-center justify-center mx-auto mb-4 text-2xl font-bold" style="font-family: 'DM Serif Display', serif;">3</div>
+          <h3 class="text-lg font-bold text-[#1A1209] mb-2">Brew and enjoy</h3>
+          <p class="text-[#1A1209]/70 leading-relaxed">Open the bag, follow the included brew guide, and taste the difference fresh makes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section id="faq" class="bg-[#F2E8D5] py-20 md:py-32 -mt-1">
+    <div class="max-w-3xl mx-auto px-6">
+      <h2 class="text-3xl md:text-4xl font-bold text-[#1A1209] mb-12 text-center" style="font-family: 'DM Serif Display', serif;" data-aos="fade-up">Frequently Asked Questions</h2>
+
+      <div class="space-y-4">
+        <details class="bg-[#FAF6EF] rounded-xl border border-[#3B2F20]/20 overflow-hidden" data-aos="fade-up" data-aos-delay="100">
+          <summary class="flex items-center justify-between p-6 font-semibold text-[#1A1209] text-lg">
+            How fresh is the coffee when it arrives?
+            <span class="material-symbols-outlined faq-chevron text-[#C8553D]">expand_more</span>
+          </summary>
+          <div class="px-6 pb-6 text-[#1A1209]/80 leading-relaxed">Every bag ships within 48 hours of roasting. Most subscribers receive their coffee 3–5 days after roast date — far fresher than anything on a store shelf.</div>
+        </details>
+
+        <details class="bg-[#FAF6EF] rounded-xl border border-[#3B2F20]/20 overflow-hidden" data-aos="fade-up" data-aos-delay="150">
+          <summary class="flex items-center justify-between p-6 font-semibold text-[#1A1209] text-lg">
+            Can I choose my roast level?
+            <span class="material-symbols-outlined faq-chevron text-[#C8553D]">expand_more</span>
+          </summary>
+          <div class="px-6 pb-6 text-[#1A1209]/80 leading-relaxed">Yes. During signup you'll select your preference: light, medium, or dark. We match you with origins that shine at your chosen roast. You can change your preference anytime from your account.</div>
+        </details>
+
+        <details class="bg-[#FAF6EF] rounded-xl border border-[#3B2F20]/20 overflow-hidden" data-aos="fade-up" data-aos-delay="200">
+          <summary class="flex items-center justify-between p-6 font-semibold text-[#1A1209] text-lg">
+            What if I need to skip or cancel?
+            <span class="material-symbols-outlined faq-chevron text-[#C8553D]">expand_more</span>
+          </summary>
+          <div class="px-6 pb-6 text-[#1A1209]/80 leading-relaxed">Skip any shipment up to 48 hours before your roast date. Cancel anytime — no fees, no contracts, no phone call required. Everything is managed from your account dashboard.</div>
+        </details>
+
+        <details class="bg-[#FAF6EF] rounded-xl border border-[#3B2F20]/20 overflow-hidden" data-aos="fade-up" data-aos-delay="250">
+          <summary class="flex items-center justify-between p-6 font-semibold text-[#1A1209] text-lg">
+            Do you offer decaf?
+            <span class="material-symbols-outlined faq-chevron text-[#C8553D]">expand_more</span>
+          </summary>
+          <div class="px-6 pb-6 text-[#1A1209]/80 leading-relaxed">We rotate one decaf single-origin per quarter, processed using the Swiss Water method. Select 'Include Decaf' in your preferences to receive it when available.</div>
+        </details>
+
+        <details class="bg-[#FAF6EF] rounded-xl border border-[#3B2F20]/20 overflow-hidden" data-aos="fade-up" data-aos-delay="300">
+          <summary class="flex items-center justify-between p-6 font-semibold text-[#1A1209] text-lg">
+            Is your packaging sustainable?
+            <span class="material-symbols-outlined faq-chevron text-[#C8553D]">expand_more</span>
+          </summary>
+          <div class="px-6 pb-6 text-[#1A1209]/80 leading-relaxed">Our bags are fully compostable — certified BPI and TUV. The mailer box is 100% recycled cardboard. We offset shipping carbon for every order through our partnership with Pachama.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FINAL CTA ===== -->
+  <section class="bg-[#1A1209] py-20 md:py-32 text-center">
+    <div class="max-w-3xl mx-auto px-6" data-aos="fade-up">
+      <h2 class="text-3xl md:text-4xl font-bold text-[#FAF6EF] mb-6" style="font-family: 'DM Serif Display', serif;">Your Morning Ritual Starts Here</h2>
+      <p class="text-lg text-[#FAF6EF]/80 mb-8 leading-relaxed">Join 12,400+ subscribers who traded stale for extraordinary. Free shipping on every order. Skip, pause, or cancel anytime.</p>
+      <a href="#pricing" class="rounded-full px-8 py-4 text-lg font-semibold bg-[#C8553D] text-[#FAF6EF] hover:scale-105 hover:shadow-xl transition-all duration-300 inline-block">Get Started — Free Shipping</a>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="bg-[#1A1209] border-t border-[#3B2F20] py-16">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid md:grid-cols-4 gap-12">
+        <!-- Brand -->
+        <div class="md:col-span-1">
+          <p class="text-2xl font-bold text-[#FAF6EF] mb-4" style="font-family: 'DM Serif Display', serif;">Daybreaker</p>
+          <p class="text-[#FAF6EF]/60 text-sm leading-relaxed">Small-batch, single-origin coffee roasted in Portland and shipped fresh to your door.</p>
+        </div>
+
+        <!-- Nav -->
+        <div>
+          <h4 class="font-semibold text-[#FAF6EF] mb-4 text-sm uppercase tracking-wider">Navigate</h4>
+          <ul class="space-y-2">
+            <li><a href="#hero" class="text-[#FAF6EF]/60 hover:text-[#D4A24E] transition-colors text-sm">Home</a></li>
+            <li><a href="#how-it-works" class="text-[#FAF6EF]/60 hover:text-[#D4A24E] transition-colors text-sm">How It Works</a></li>
+            <li><a href="#pricing" class="text-[#FAF6EF]/60 hover:text-[#D4A24E] transition-colors text-sm">Pricing</a></li>
+            <li><a href="#features" class="text-[#FAF6EF]/60 hover:text-[#D4A24E] transition-colors text-sm">Our Story</a></li>
+            <li><a href="#faq" class="text-[#FAF6EF]/60 hover:text-[#D4A24E] transition-colors text-sm">FAQ</a></li>
+          </ul>
+        </div>
+
+        <!-- Legal -->
+        <div>
+          <h4 class="font-semibold text-[#FAF6EF] mb-4 text-sm uppercase tracking-wider">Legal</h4>
+          <ul class="space-y-2">
+            <li><a href="#" class="text-[#FAF6EF]/60 hover:text-[#D4A24E] transition-colors text-sm">Privacy Policy</a></li>
+            <li><a href="#" class="text-[#FAF6EF]/60 hover:text-[#D4A24E] transition-colors text-sm">Terms of Service</a></li>
+            <li><a href="#" class="text-[#FAF6EF]/60 hover:text-[#D4A24E] transition-colors text-sm">Shipping Policy</a></li>
+          </ul>
+        </div>
+
+        <!-- Social + Contact -->
+        <div>
+          <h4 class="font-semibold text-[#FAF6EF] mb-4 text-sm uppercase tracking-wider">Connect</h4>
+          <ul class="space-y-2">
+            <li><a href="#" class="text-[#FAF6EF]/60 hover:text-[#D4A24E] transition-colors text-sm">Instagram</a></li>
+            <li><a href="#" class="text-[#FAF6EF]/60 hover:text-[#D4A24E] transition-colors text-sm">TikTok</a></li>
+            <li><a href="#" class="text-[#FAF6EF]/60 hover:text-[#D4A24E] transition-colors text-sm">X</a></li>
+            <li><a href="mailto:hello@daybreakerco.com" class="text-[#FAF6EF]/60 hover:text-[#D4A24E] transition-colors text-sm">hello@daybreakerco.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="border-t border-[#3B2F20] mt-12 pt-8 text-center">
+        <p class="text-[#FAF6EF]/40 text-sm">&copy; 2026 Daybreaker Coffee Co. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== SCRIPTS ===== -->
+  <script>
+    AOS.init({ duration: 800, once: true });
+
+    // Mobile menu toggle
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuIcon = menuBtn.querySelector('.material-symbols-outlined');
+
+    menuBtn.addEventListener('click', () => {
+      const isOpen = !mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden');
+      menuIcon.textContent = isOpen ? 'menu' : 'close';
+    });
+
+    // Close mobile menu on link click
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        menuIcon.textContent = 'menu';
+      });
+    });
+  </script>
+</body>
+</html>
